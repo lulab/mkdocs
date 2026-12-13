@@ -1,5 +1,8 @@
 # AI for cell-free RNA (cfRNA)
 
+>[!tips] cfRNA papers curated by senior students in Lu Lab  
+> 📖 [Link](http://123.56.118.48/paper/)
+
 ![](img/cfRNA.webp){:style="width: 39%; "}
 
 ## I. cfRNA - Basics
