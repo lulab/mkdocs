@@ -61,6 +61,7 @@ plugins:
   - redirects:
       redirect_maps:
         'home/index.md': 'https://www.ncrnalab.org/home'
+        'home/people/index.md': 'https://www.ncrnalab.org/home/people'
         'home/intro/index.md': 'https://www.ncrnalab.org/home/intro'
         'home/vision-AI.html': 'https://www.ncrnalab.org/home/vision-AI'
         'home/software.html': 'https://www.ncrnalab.org/home/software'
@@ -74,6 +75,7 @@ repo_url: https://github.com/lulab
 repo_name: github/lulab
 nav:
   - Home: /home
+  - People: /home/people
   - Projects: 
     - Research Projects: projects/proj.md
     - Background: projects/background.md
@@ -89,11 +91,6 @@ nav:
     - <b>Tips for Writing</b>: publications/writing.md
     - Patent: publications/IP.md
     - News: publications/news.md
-  - People: 
-    - People: people/index.md
-    - Academic Tree: people/academic.md
-    - Join Us: people/join-us.md
-    - Collaborations: people/open.md
   - Literature Reading:
     - Literature Reading: reading/index.md
     - Startup Readings:
